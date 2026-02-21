@@ -1,0 +1,9 @@
+#ignore kaggle dataset so that heavey files in github may reduce the speed
+data/
+
+#The trained model file is generated output and can be reproduced from the training script. Therefore, it is excluded from version control to keep the repository lightweight and reproducible
+
+*.pkl
+*.joblib
+
+_pycache_/

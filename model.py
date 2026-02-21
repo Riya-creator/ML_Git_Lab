@@ -21,3 +21,9 @@ y_pred = model.predict(X_test)
 accuracy = r2_score(y_test, y_pred)
 
 print("Linear Regression R2 Score:", accuracy)
+
+from sklearn.preprocessing import StandardScaler
+
+scaler = StandardScaler()
+X_train = scaler.fit_transform(X_train)
+X_test = scaler.transform(X_test)
